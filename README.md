@@ -44,6 +44,10 @@ Install dependencies:
 
     python main.py
 
+## Run tests
+
+    python -m unittest discover -s tests -v
+
 ## Project status
 
 Under development.
